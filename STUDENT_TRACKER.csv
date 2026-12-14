@@ -1,0 +1,6 @@
+Student,Assigned Module,Branch Name,Page Object Done,Tests Done,Local Run,Pull Request,CI Status,Trainer Comments
+Student 1,Login,feature/student1-login,,,,,,
+Student 2,Products,feature/student2-products,,,,,,
+Student 3,Cart,feature/student3-cart,,,,,,
+Student 4,Checkout,feature/student4-checkout,,,,,,
+Student 5,Integration-CI,feature/student5-integration,,,,,,

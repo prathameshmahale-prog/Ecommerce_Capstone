@@ -1,0 +1,22 @@
+Test Case ID,Module,Scenario,Type,Expected Result,Automated Coverage,Result
+LOGIN-001,Login,Valid login,Positive,Products page displayed,Yes,Pass
+LOGIN-002,Login,Invalid password,Negative,Error message displayed,Yes,Pass
+LOGIN-003,Login,Locked-out user,Negative,Locked out message displayed,Yes,Pass
+LOGIN-004,Login,Blank username and password,Negative,Required validation displayed,Yes,Pass
+LOGIN-005,Login,Logout,Positive,Login page displayed,Yes,Pass
+PROD-001,Products,Inventory display,Positive,Expected products displayed,Yes,Pass
+PROD-002,Products,Sort A-Z,Positive,Names ascending,Yes,Pass
+PROD-003,Products,Sort Z-A,Positive,Names descending,Yes,Pass
+PROD-004,Products,Sort price low-high and high-low,Positive,Prices ascending and descending,Yes,Pass
+PROD-005,Products,Add item,Positive,Cart badge increments,Yes,Pass
+PROD-006,Products,Add multiple items,Positive,Cart badge matches count,Yes,Pass
+CART-001,Cart,View added product name price and quantity,Positive,Product details appear in cart,Yes,Pass
+CART-002,Cart,Remove product,Positive,Cart becomes empty,Yes,Pass
+CART-003,Cart,Continue shopping,Positive,Products page displayed,Yes,Pass
+CART-004,Cart,Proceed checkout,Positive,Checkout page displayed,Yes,Pass
+CHK-001,Checkout,Complete purchase,End-to-end,Confirmation displayed,Yes,Pass
+CHK-002,Checkout,Blank first name,Negative,First Name required message,Yes,Pass
+CHK-003,Checkout,Blank last name,Negative,Last Name required message,Yes,Pass
+CHK-004,Checkout,Blank postal code,Negative,Postal Code required message,Yes,Pass
+CHK-005,Checkout,Verify subtotal tax and total,Positive,Total is correct,Yes,Pass
+E2E-001,Integration,Full purchase and logout lifecycle,End-to-end,Order confirmed and user logged out,Yes,Pass

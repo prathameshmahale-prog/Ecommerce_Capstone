@@ -1,0 +1,61 @@
+{
+  "users": {
+    "standard": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "lockedOut": {
+      "username": "locked_out_user",
+      "password": "secret_sauce"
+    },
+    "invalid": {
+      "username": "standard_user",
+      "password": "wrong_password"
+    }
+  },
+  "errorMessages": {
+    "invalidCredentials": "Epic sadface: Username and password do not match any user in this service",
+    "lockedOutUser": "Epic sadface: Sorry, this user has been locked out.",
+    "usernameRequired": "Epic sadface: Username is required",
+    "passwordRequired": "Epic sadface: Password is required",
+    "firstNameRequired": "Error: First Name is required",
+    "lastNameRequired": "Error: Last Name is required",
+    "postalCodeRequired": "Error: Postal Code is required"
+  },
+  "products": {
+    "expectedTotalCount": 6,
+    "backpack": {
+      "id": "sauce-labs-backpack",
+      "name": "Sauce Labs Backpack",
+      "price": 29.99,
+      "priceText": "$29.99"
+    },
+    "bikeLight": {
+      "id": "sauce-labs-bike-light",
+      "name": "Sauce Labs Bike Light",
+      "price": 9.99,
+      "priceText": "$9.99"
+    },
+    "boltTShirt": {
+      "id": "sauce-labs-bolt-t-shirt",
+      "name": "Sauce Labs Bolt T-Shirt",
+      "price": 15.99,
+      "priceText": "$15.99"
+    }
+  },
+  "sortOptions": {
+    "nameAsc": "az",
+    "nameDesc": "za",
+    "priceLowHigh": "lohi",
+    "priceHighLow": "hilo"
+  },
+  "checkout": {
+    "validCustomer": {
+      "firstName": "Alex",
+      "lastName": "Tester",
+      "postalCode": "500001"
+    },
+    "taxRate": 0.08,
+    "confirmationHeader": "Thank you for your order!"
+  }
+}
